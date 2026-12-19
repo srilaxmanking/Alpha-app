@@ -1,0 +1,6 @@
+{
+  "name": "Alpha",
+  "description": "Personal local-first AI assistant Alpha for Android 12+ with Material You dark cyan-blue design, floating push-to-talk overlay, offline quick voice commands, smart reminders, and optional Gemini cloud intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

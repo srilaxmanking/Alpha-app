@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Alpha</string>
+    <string name="tagline_personal_local">Personal • Local-First AI</string>
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_reminders">Needs</string>
+    <string name="nav_commands">Voice</string>
+    <string name="nav_personal">Personal</string>
+    <string name="mode_local_eco">Local Eco</string>
+    <string name="mode_hybrid_smart">Hybrid Smart</string>
+    <string name="hint_ask_aether">Ask Alpha or hold orb to talk…</string>
+    <string name="cd_push_to_talk">Hold to push to talk</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_add_reminder">Add personal reminder</string>
+    <string name="cd_add_voice_command">Add short voice command</string>
+    <string name="cd_toggle_floating_orb">Toggle floating push to talk orb</string>
+</resources>

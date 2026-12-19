@@ -1,0 +1,6 @@
+@echo off
+cd /d "%~dp0"
+echo Installing Alpha Windows dependencies...
+python -m pip install -r requirements.txt
+echo Starting Alpha Character on Windows...
+start "" pythonw alpha_desktop.py
